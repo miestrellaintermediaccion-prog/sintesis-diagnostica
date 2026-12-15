@@ -3745,11 +3745,7 @@
   "personas": [
     {
       "entidad": "Asociación IntermediAcción",
-      "nombre": "Cristina Blasco Jiménez",
       "cargo": "Técnica comunitaria y promotora de igualdad",
-      "correo": "crisblasco@intermediaccion.es",
-      "telefono": "676013199",
-      "preferencia": "",
       "espacios": [
         "cuidados",
         "convivencia",
@@ -3758,11 +3754,7 @@
     },
     {
       "entidad": "Asociación IntermediAcción",
-      "nombre": "Fran Baeza Segovia",
       "cargo": "Coordinador Proyecto de Intervención Comunitaria",
-      "correo": "franbaeza@intermediaccion.es",
-      "telefono": "676013199",
-      "preferencia": "",
       "espacios": [
         "cuidados",
         "convivencia",
@@ -3770,514 +3762,244 @@
       ]
     },
     {
-      "nombre": "Juan Alonso Ballester Segundo",
-      "cargo": "Formador FPE",
-      "correo": "formacionab.ai2@gmail.com",
-      "telefono": "",
-      "preferencia": "",
-      "fuente_fila": null,
-      "datos_completos": true,
       "entidad": "Asociación Movimiento Económico y Social (MIES)",
+      "cargo": "Formador FPE",
       "espacios": [
         "nucleo"
-      ],
-      "fila_estructura": 17,
-      "fuentes_ampliadas": [
-        "Actores!M58:O58",
-        "Acta · página PDF 17"
       ]
     },
     {
-      "nombre": "Rosa Díaz Villora",
-      "cargo": "Jefa de Sección Técnica de Servicios Sociales",
-      "correo": "rosa.diaz@albacete.es",
-      "telefono": "967596100 ext. 11410",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": null,
-      "datos_completos": true,
-      "entidad": "Ayuntamiento · Acción social",
-      "espacios": [
-        "nucleo"
-      ],
-      "fila_estructura": 2,
-      "fuentes_ampliadas": [
-        "Actores!M121:O121",
-        "contactos transversales!B41:F41",
-        "CONTACTOS ETR!B51"
-      ]
-    },
-    {
-      "nombre": "Carmen Gómez Monteagudo",
-      "cargo": "Técnico de juventud",
-      "correo": "carmen.gomezm@albacete.es",
-      "telefono": "676900310",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 10,
-      "datos_completos": true,
       "entidad": "Ayuntamiento · Centro Joven",
+      "cargo": "Técnico de juventud",
       "espacios": [
         "convivencia"
-      ],
-      "fila_estructura": 16
+      ]
     },
     {
-      "nombre": "Carmen Campos Rosa",
-      "cargo": "Educadora comunitaria",
-      "correo": "camcarmen@gmail.com",
-      "telefono": "691452199",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 32,
-      "datos_completos": true,
       "entidad": "Ayuntamiento · Participación Ciudadana",
+      "cargo": "Educadora comunitaria",
       "espacios": [
         "cuidados"
-      ],
-      "fila_estructura": 4
+      ]
     },
     {
-      "nombre": "Juan Ángel Vila Bernabé",
+      "entidad": "Ayuntamiento · Policía Local de Albacete",
       "cargo": "Subinspector",
-      "correo": "juanangel.vila@albacete.es",
-      "telefono": "",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 22,
-      "datos_completos": true,
-      "entidad": "Ayuntamiento · Policía Local de Albacete",
       "espacios": [
         "convivencia"
-      ],
-      "fila_estructura": 23
+      ]
     },
     {
-      "nombre": "María José Corredor Blázquez",
+      "entidad": "Ayuntamiento · Policía Local de Albacete",
       "cargo": "Inspectora",
-      "correo": "josecorredorblazquez@gmail.com",
-      "telefono": "",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 23,
-      "datos_completos": true,
-      "entidad": "Ayuntamiento · Policía Local de Albacete",
       "espacios": [
         "convivencia"
-      ],
-      "fila_estructura": 24
+      ]
     },
     {
-      "nombre": "Alicia López Tendero",
-      "cargo": "Trabajadora social (Zona A)",
-      "correo": "alicia.lopez@albacete.es",
-      "telefono": "967596100 ext. 21705",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 12,
-      "datos_completos": true,
       "entidad": "Ayuntamiento · SS.SS. de Atención Primaria",
+      "cargo": "Trabajadora social (Zona A)",
       "espacios": [
         "cuidados"
-      ],
-      "fila_estructura": 10,
-      "fuentes_ampliadas": [
-        "Actores!M113:O113"
-      ],
-      "fuente_actualizacion_contactos": "Datos facilitados expresamente por el usuario el 9 de diciembre de 2026"
+      ]
     },
     {
-      "nombre": "Gracia Aguilar Bañón",
+      "entidad": "Ayuntamiento · SS.SS. de Atención Primaria",
       "cargo": "Educadora comunitaria (Zona A)",
-      "correo": "gracia.aguilar@albacete.es",
-      "telefono": "967240963",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 11,
-      "datos_completos": true,
-      "entidad": "Ayuntamiento · SS.SS. de Atención Primaria",
       "espacios": [
         "convivencia"
-      ],
-      "fila_estructura": 8
+      ]
     },
     {
-      "nombre": "Lorena López Cifuentes",
-      "cargo": "Trabajador social (Zona A)",
-      "correo": "lorena.lopez@albacete.es",
-      "telefono": "967240963",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 15,
-      "datos_completos": true,
       "entidad": "Ayuntamiento · SS.SS. de Atención Primaria",
+      "cargo": "Trabajadora Social",
       "espacios": [
         "cuidados"
-      ],
-      "fila_estructura": 9
+      ]
     },
     {
-      "nombre": "Nuria Tébar Martínez",
-      "cargo": "Trabajadora social (Zona A)",
-      "correo": "nuria.tebar@albacete.es",
-      "telefono": "967240963",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 16,
-      "datos_completos": true,
       "entidad": "Ayuntamiento · SS.SS. de Atención Primaria",
+      "cargo": "Trabajadora social (Zona A)",
       "espacios": [
         "convivencia",
         "nucleo"
-      ],
-      "fila_estructura": 7
+      ]
     },
     {
-      "nombre": "Pilar Limón Fernández-Caballero",
-      "cargo": "Educadora comunitaria (Zona A)",
-      "correo": "pilar.limon@albacete.es",
-      "telefono": "967240963",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 14,
-      "datos_completos": true,
       "entidad": "Ayuntamiento · SS.SS. de Atención Primaria",
+      "cargo": "Educadora comunitaria (Zona A)",
       "espacios": [
         "cuidados",
         "nucleo"
-      ],
-      "fila_estructura": 6
+      ]
     },
     {
-      "nombre": "Juanma Davia Pascual",
-      "cargo": "Mediación jurídica",
-      "correo": "mjuridica2@caritasalbacete.org",
-      "telefono": "967222600",
-      "preferencia": "",
-      "fuente_fila": null,
-      "datos_completos": true,
       "entidad": "Cáritas Diocesana de Albacete",
-      "espacios": [
-        "cuidados"
-      ],
-      "fila_estructura": 31,
-      "fuente_actualizacion_contactos": "Datos facilitados expresamente por el usuario el 9 de diciembre de 2026"
-    },
-    {
-      "nombre": "María Cortés López",
-      "cargo": "Trabajadora social",
-      "correo": "maria.cortes@caritasalbacete.org",
-      "telefono": "",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 4,
-      "datos_completos": true,
-      "entidad": "Cáritas Diocesana de Albacete",
-      "espacios": [
-        "cuidados",
-        "convivencia"
-      ],
-      "fila_estructura": 33
-    },
-    {
-      "nombre": "Pepe Sánchez Sánchez",
       "cargo": "Abogado",
-      "correo": "mjuridica@caritasalbacete.org",
-      "telefono": "967222600",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 21,
-      "datos_completos": true,
+      "espacios": [
+        "cuidados"
+      ]
+    },
+    {
       "entidad": "Cáritas Diocesana de Albacete",
+      "cargo": "Trabajadora social",
+      "espacios": [
+        "cuidados",
+        "convivencia"
+      ]
+    },
+    {
+      "entidad": "Cáritas Diocesana de Albacete",
+      "cargo": "Abogado",
       "espacios": [
         "cuidados",
         "nucleo"
-      ],
-      "fila_estructura": 32,
-      "fuentes_ampliadas": [
-        "Actores!M47:O47; repara número de ocho dígitos del formulario. El acta de 2025 ofrece otro teléfono: 967240941."
       ]
     },
     {
-      "nombre": "Ana Isabel Garrido Talavera",
-      "cargo": "Directora y profesora de servicios a la comunidad",
-      "correo": "aigt01@educastillalamancha.es",
-      "telefono": "",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 28,
-      "datos_completos": true,
       "entidad": "CEIP-Ses-AA La Paz",
+      "cargo": "Directora y profesora de servicios a la comunidad",
       "espacios": [
         "convivencia"
-      ],
-      "fila_estructura": 3
-    },
-    {
-      "nombre": "Fermín Ponce Jara",
-      "cargo": "Enfermero",
-      "correo": "fponce@sescam.jccm.es",
-      "telefono": "967245379",
-      "preferencia": "",
-      "fuente_fila": null,
-      "datos_completos": true,
-      "entidad": "Centro de Salud Zona 1 · SESCAM",
-      "espacios": [
-        "cuidados"
-      ],
-      "fila_estructura": 30,
-      "fuentes_ampliadas": [
-        "Actores!M107:N107"
-      ],
-      "fuente_actualizacion_contactos": "Datos facilitados expresamente por el usuario el 9 de diciembre de 2026"
-    },
-    {
-      "nombre": "María Soria Vergara",
-      "cargo": "Enfermera",
-      "correo": "mmsv53@sescam.jccm.es",
-      "telefono": "967245379",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 24,
-      "datos_completos": true,
-      "entidad": "Centro de Salud Zona 1 · SESCAM",
-      "espacios": [
-        "cuidados"
-      ],
-      "fila_estructura": 26,
-      "fuentes_ampliadas": [
-        "Acta · página PDF 18; teléfono del centro, frente a móvil de Actores!O104"
       ]
     },
     {
-      "nombre": "Alberto Martínez Requena",
-      "cargo": "Médico Residente Medicina Familiar y Comunitaria",
-      "correo": "correalbermr10@gmail.com",
-      "telefono": "",
-      "preferencia": "",
-      "fuente_fila": null,
-      "datos_completos": true,
-      "entidad": "Centro de Salud Zona 8 · SESCAM",
+      "entidad": "Centro de Salud Zona 1 · SESCAM",
+      "cargo": "Enfermero - Referente de Salud Comunitaria del EAP",
       "espacios": [
         "cuidados"
-      ],
-      "fila_estructura": 25,
-      "sin_telefono_profesional_confirmado": true,
-      "fuente_actualizacion_contactos": "Datos facilitados expresamente por el usuario el 9 de diciembre de 2026"
+      ]
     },
     {
-      "nombre": "Palmira Martínez López",
-      "cargo": "Trabajadora social",
-      "correo": "palmiram@sescam.jccm.es",
-      "telefono": "",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 6,
-      "datos_completos": true,
+      "entidad": "Centro de Salud Zona 1 · SESCAM",
+      "cargo": "Enfermera - Referente de Salud Comunitaria del EAP",
+      "espacios": [
+        "cuidados"
+      ]
+    },
+    {
+      "entidad": "Centro de Salud Zona 8 · SESCAM",
+      "cargo": "Médico Residente Medicina Familiar y Comunitaria",
+      "espacios": [
+        "cuidados"
+      ]
+    },
+    {
       "entidad": "Centros de Salud Zona 1 y Zona 6 · SESCAM",
+      "cargo": "Trabajadora social",
       "espacios": [
         "cuidados"
       ],
-      "fila_estructura": 27,
       "entidades": [
         "Centro de Salud Zona 1 · SESCAM",
         "Centro de Salud Zona 6 · SESCAM"
       ]
     },
     {
-      "nombre": "Alfonso Chillerón Salmerón",
-      "cargo": "Farmacéutico del Centro de Información del Medicamento",
-      "correo": "cimab@redfarma.org",
-      "telefono": "",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 20,
-      "datos_completos": true,
       "entidad": "Colegio Oficial de Farmacéuticos/as de Albacete",
+      "cargo": "Farmacéutico del Centro de Información del Medicamento",
       "espacios": [
         "cuidados"
-      ],
-      "fila_estructura": 18,
-      "fuente_actualizacion_cargo": "Dato directo del usuario, 9 de diciembre de 2026"
-    },
-    {
-      "nombre": "Sara Panadero García",
-      "cargo": "Farmacéutica titular",
-      "correo": "sara@panadero.com",
-      "telefono": "967216462",
-      "preferencia": "",
-      "fuente_fila": null,
-      "datos_completos": false,
-      "entidad": "Farmacia Cid 51 · Sara Panadero",
-      "espacios": [
-        "cuidados"
-      ],
-      "fila_estructura": 21,
-      "fuentes_ampliadas": [
-        "Actores!M157:N157"
       ]
     },
     {
-      "entidad": "Farmacia Dora Liante Gutiérrez",
-      "nombre": "Adoración Liante Gutiérrez",
+      "entidad": "Farmacia Cid 51",
       "cargo": "Farmacéutica titular",
-      "correo": "farmaciadora2018@gmail.com",
-      "telefono": "967211566",
-      "preferencia": "Por correo electrónico",
       "espacios": [
         "cuidados"
-      ],
-      "fuente_fila_estructura": 21
-    },
-    {
-      "nombre": "Juan-Gabriel Callejo Carrillo",
-      "cargo": "Farmacéutico titular",
-      "correo": "juangabriel78@gmail.com",
-      "telefono": "967243273",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 25,
-      "datos_completos": true,
-      "entidad": "Farmacia Juan-Gabriel Callejo Carrillo",
-      "espacios": [
-        "cuidados"
-      ],
-      "fila_estructura": 19
-    },
-    {
-      "nombre": "Pablo Silvestre Molina",
-      "cargo": "Farmacéutico titular",
-      "correo": "pablosilvestre@redfarma.org",
-      "telefono": "967215748",
-      "preferencia": "",
-      "fuente_fila": null,
-      "datos_completos": false,
-      "entidad": "Farmacia Pablo Silvestre Molina",
-      "espacios": [
-        "cuidados"
-      ],
-      "fila_estructura": 20,
-      "fuentes_ampliadas": [
-        "Actores!M155:N155"
       ]
     },
     {
-      "nombre": "María Luisa García-Reyes Ramos",
-      "cargo": "Preparadora laboral",
-      "correo": "marisa@fundacionasla.com",
-      "telefono": "",
-      "preferencia": "",
-      "fuente_fila": 18,
-      "datos_completos": true,
+      "entidad": "Farmacia Dora",
+      "cargo": "Farmacéutica titular",
+      "espacios": [
+        "cuidados"
+      ]
+    },
+    {
+      "entidad": "Farmacia Ortopedia Callejo",
+      "cargo": "Farmacéutico titular",
+      "espacios": [
+        "cuidados"
+      ]
+    },
+    {
+      "entidad": "Farmacia Silvestre Molina",
+      "cargo": "Farmacéutico titular",
+      "espacios": [
+        "cuidados"
+      ]
+    },
+    {
       "entidad": "Fundación ASLA",
+      "cargo": "Preparadora laboral",
       "espacios": [
         "cuidados"
-      ],
-      "fila_estructura": 14
+      ]
     },
     {
-      "nombre": "Cortes Muñoz Muñoz",
-      "cargo": "Técnica calí (programa de mujer)",
-      "correo": "cortes.munoz@gitanos.org",
-      "telefono": "967220975",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 9,
-      "datos_completos": true,
       "entidad": "Fundación Secretariado Gitano (FSG) en Albacete",
+      "cargo": "Técnica Programa Calí",
       "espacios": [
         "cuidados"
-      ],
-      "fila_estructura": 12,
-      "alternativa_nombre": "Sandra Plantón García",
-      "conflicto_formulario": "La fila 8 repite el nombre Cortes Muñoz Muñoz con cargo Orientadora educativa y correo sandra.garcia@gitanos.org; se conserva como conflicto de identidad y no se atribuye a Sandra."
+      ]
     },
     {
-      "nombre": "Encarnación Ballesteros Sevilla",
+      "entidad": "Fundación Secretariado Gitano (FSG) en Albacete",
       "cargo": "Coordinación",
-      "correo": "encarnacion.ballesteros@gitanos.org",
-      "telefono": "967220975",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 5,
-      "datos_completos": true,
-      "entidad": "Fundación Secretariado Gitano (FSG) en Albacete",
       "espacios": [
         "convivencia",
         "nucleo"
-      ],
-      "fila_estructura": 11
+      ]
     },
     {
-      "nombre": "Yolanda Sánchez Ballestero",
+      "entidad": "Fundación Secretariado Gitano (FSG) en Albacete",
       "cargo": "Orientadora educativa",
-      "correo": "yolanda.sanchez@gitanos.org",
-      "telefono": "967220975",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 7,
-      "datos_completos": true,
-      "entidad": "Fundación Secretariado Gitano (FSG) en Albacete",
       "espacios": [
         "convivencia"
-      ],
-      "fila_estructura": 13
+      ]
     },
     {
-      "nombre": "María Emilia Villena Zálvez",
-      "cargo": "Médica de Familia – Referente de Salud Comunitaria GAI Albacete",
-      "correo": "mevillena@sescam.jccm.es",
-      "telefono": "",
-      "preferencia": "",
-      "fuente_fila": null,
-      "datos_completos": true,
       "entidad": "GAI Albacete · SESCAM",
+      "cargo": "Médica de Familia – Referente de Salud Comunitaria GAI Albacete",
       "espacios": [
         "convivencia",
         "nucleo"
-      ],
-      "fila_estructura": 28,
-      "fuentes_ampliadas": [
-        "Acta · página PDF 18",
-        "CONTACTOS ETR!B24"
       ]
     },
     {
-      "nombre": "Sara García del Real Caballero",
-      "cargo": "Enfermera FyC – Referente de Salud Comunitaria GAI Albacete",
-      "correo": "sagarciadel@sescam.jccm.es",
-      "telefono": "",
-      "preferencia": "",
-      "fuente_fila": null,
-      "datos_completos": true,
       "entidad": "GAI Albacete · SESCAM",
+      "cargo": "Enfermera FyC – Referente de Salud Comunitaria GAI Albacete",
       "espacios": [
         "convivencia"
-      ],
-      "fila_estructura": 29,
-      "fuentes_ampliadas": [
-        "Acta · página PDF 18",
-        "Actores!N110"
       ]
     },
     {
-      "nombre": "Carmen Belén Martínez Escobar",
-      "cargo": "Investigadora",
-      "correo": "carmenb.martinez@uclm.es",
-      "telefono": "",
-      "preferencia": "Por correo electrónico",
-      "fuente_fila": 31,
-      "datos_completos": true,
       "entidad": "Observatorio Local de Sostenibilidad (UCLM) y Consejo Social",
+      "cargo": "Investigadora",
       "espacios": [
         "cuidados",
         "nucleo"
-      ],
-      "fila_estructura": 5
+      ]
     }
   ],
   "informadas": [
     {
-      "nombre": "Daniel Zerbo Traore",
-      "cargo": "Profesor de español",
-      "correo": "dzerbo@accem.es",
-      "telefono": "",
-      "preferencia": "Por correo electrónico",
       "entidad": "ACCEM",
-      "fuente_fila": 26
+      "cargo": "Profesor de español",
+      "espacios": []
     }
   ],
   "counts": {
     "cuidados": 21,
     "convivencia": 13,
-    "nucleo": 10
+    "nucleo": 9
   },
   "fuentes": {
     "matriz": "Resultados reales II ETR\\2026-11-30\\MATRIZ DE DATOS COMPLETA.xlsx",
     "traduccion": "Retos_reformulados.txt",
     "monografia": "Version_impresion_2026-10-27\\Revision_6\\Monografia_Comunitaria_IMPRESION_HORIZONTAL_v6.pdf",
-    "registro": "Resultados reales II ETR\\Distribución de entidades y técnicos en estructuras\\Registro inscripciones en la estructura técnica. II ETR.xlsx",
-    "datos_personales": "RESPUESTAS FORMULARIO INSCRIPCION (si da error, abrir el otro con el mismo nombre).xlsx"
+    "registro": "Resultados reales II ETR\\Distribución de entidades y técnicos en estructuras\\Registro inscripciones en la estructura técnica. II ETR.xlsx"
   },
   "publicacion": {
     "url": "https://intermediaccion.es/wp-content/uploads/2026/05/Monografia_Comunitaria_Seiscientas_Cerrico.pdf",
@@ -4546,7 +4268,6 @@
   "colores_entidades": {
     "Asociación IntermediAcción": "#eacb87",
     "Asociación Movimiento Económico y Social (MIES)": "#d0bce5",
-    "Ayuntamiento · Acción social": "#aecfe9",
     "Ayuntamiento · Centro Joven": "#a8d9d4",
     "Ayuntamiento · Participación Ciudadana": "#dfbbd3",
     "Ayuntamiento · Policía Local de Albacete": "#b5c3eb",
@@ -4556,10 +4277,10 @@
     "Centro de Salud Zona 1 · SESCAM": "#efb4c1",
     "Centro de Salud Zona 8 · SESCAM": "#eadf91",
     "Colegio Oficial de Farmacéuticos/as de Albacete": "#b1d6c1",
-    "Farmacia Cid 51 · Sara Panadero": "#eeb8a9",
-    "Farmacia Dora Liante Gutiérrez": "#c7bae8",
-    "Farmacia Juan-Gabriel Callejo Carrillo": "#d7bb9c",
-    "Farmacia Pablo Silvestre Molina": "#efcb98",
+    "Farmacia Cid 51": "#eeb8a9",
+    "Farmacia Dora": "#c7bae8",
+    "Farmacia Ortopedia Callejo": "#d7bb9c",
+    "Farmacia Silvestre Molina": "#efcb98",
     "Fundación ASLA": "#c9d88f",
     "Fundación Secretariado Gitano (FSG) en Albacete": "#d8b8dc",
     "GAI Albacete · SESCAM": "#a9d9c4",
@@ -4571,7 +4292,6 @@
   "acentos_entidades": {
     "Asociación IntermediAcción": "#9b6b16",
     "Asociación Movimiento Económico y Social (MIES)": "#76518d",
-    "Ayuntamiento · Acción social": "#356b91",
     "Ayuntamiento · Centro Joven": "#2c7772",
     "Ayuntamiento · Participación Ciudadana": "#98547c",
     "Ayuntamiento · Policía Local de Albacete": "#4b5e9f",
@@ -4581,10 +4301,10 @@
     "Centro de Salud Zona 1 · SESCAM": "#a7425e",
     "Centro de Salud Zona 8 · SESCAM": "#8b7b20",
     "Colegio Oficial de Farmacéuticos/as de Albacete": "#397355",
-    "Farmacia Cid 51 · Sara Panadero": "#a4543d",
-    "Farmacia Dora Liante Gutiérrez": "#6c579f",
-    "Farmacia Juan-Gabriel Callejo Carrillo": "#89613a",
-    "Farmacia Pablo Silvestre Molina": "#a06d28",
+    "Farmacia Cid 51": "#a4543d",
+    "Farmacia Dora": "#6c579f",
+    "Farmacia Ortopedia Callejo": "#89613a",
+    "Farmacia Silvestre Molina": "#a06d28",
     "Fundación ASLA": "#697d28",
     "Fundación Secretariado Gitano (FSG) en Albacete": "#88528e",
     "GAI Albacete · SESCAM": "#367c61",
