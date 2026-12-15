@@ -7,7 +7,6 @@ Explora prioridades, mesas, directorio y galería. El buscador conserva contacto
 
 IMPRESIÓN
 Sintesis para reuniones.pdf: 6 páginas A4 apaisadas, incluidas tres páginas de directorio, una por espacio.
-Galeria para imprimir.pdf: 6 páginas A4 apaisadas.
 Imprime en color, a tamaño real o ajustado al área imprimible.
 
 El contenido se consulta sin conexión; los enlaces a la monografía publicada y redes sociales requieren internet. Los campos ausentes permanecen en blanco y solo se resaltan las preferencias declaradas.
