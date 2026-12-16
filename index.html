@@ -216,7 +216,15 @@
 .informed-card b{display:block;font:800 14pt/1.2 var(--round);border-bottom:1px solid #1e3a2f33;padding-bottom:4mm}
 .informed-card p{font-size:11pt;margin:4mm 0}
 .informed-card span{display:inline-block;background:var(--paper);border-radius:8mm;padding:1mm 3mm;font-size:9pt;font-weight:bold}
-}</style><style>.pending-disclosure{margin-top:16px}.pending-disclosure summary{font-size:14px}.pending-entities{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px}.pending-entity{background:#ffff00;color:#171717;padding:14px 18px;border:1px solid #d5c900;border-radius:10px}.pending-entity b{display:block}.pending-entity span{font-size:12px}@media print{.pending-print{margin-top:6mm}.pending-print h3{font-size:12pt}.pending-print .pending-entities{grid-template-columns:1fr 1fr;gap:2mm}.pending-print .pending-entity{padding:2mm 3mm;font-size:9pt}.pending-print .pending-entity span{font-size:8pt}}</style></head>
+}</style><style>
+.pending-disclosure{margin-top:16px}.pending-disclosure summary{font-size:14px}
+.pending-entities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.pending-disclosure .pending-entity{background:#f8efc5;border-left:5px solid #b6a257}
+.pending-disclosure .pending-entity .entity-title{margin-bottom:0}
+@media(max-width:1100px){.pending-entities{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pending-entities{grid-template-columns:1fr}}
+@media print{.pending-print{margin-top:6mm}.pending-print h3{font-size:12pt}.pending-print .pending-entities{grid-template-columns:1fr 1fr;gap:4mm;margin-top:3mm}.pending-print .pending-entity{background:#f8efc5;border-left:4px solid #b6a257;padding:4mm}.pending-print .pending-entity b{font-size:14pt}}
+</style></head>
 <body>
 <a class="skip" href="#mapa">Ir al contenido</a>
 <header class="topbar"><a class="brand" href="#inicio"><span class="brand-flower" aria-hidden="true">✳</span> <span class="brand-copy"><b>Síntesis interactiva del diagnóstico comunitario</b><small>Proceso Comunitario <em>Yo soy 600 y Cerrico</em></small></span></a><nav aria-label="Secciones"><a href="#mapa">Prioridades</a><a href="#espacios">Mesas</a><a href="#personas">Quiénes</a></nav><div class="social-links" aria-label="Redes del proceso"><a href="https://www.facebook.com/profile.php?id=61580829388932" target="_blank" rel="noopener noreferrer" aria-label="Facebook del proceso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V1h-3c-4 0-5 2-5 6v2H7v4h3v8"/></svg></a><a href="https://www.instagram.com/yosoy600ycerrico_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram del proceso"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1"/></svg></a><a href="https://www.tiktok.com/@yosoy600ycerrico" target="_blank" rel="noopener noreferrer" aria-label="Tiktok del proceso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v12a4 4 0 1 1-4-4M14 3c0 4 3 6 6 6"/></svg></a></div><a class="pdf-link" href="Sintesis para reuniones.pdf" target="_blank">Versión PDF</a></header>
@@ -489,10 +497,10 @@ renderSpace(activeSpace);renderComparison();renderDirectory();buildPrint();
 window.SINTESIS={data:DATA,renderSpace,renderDirectory,openItem,buildPrint,rankRow};
 </script>
 <script>
-const pendingCards=()=>DATA.pendientes.map(p=>`<article class="pending-entity"><b>${esc(p.entidad)}</b></article>`).join('');
+const pendingCards=(print=false)=>DATA.pendientes.map(p=>print?`<article class="informed-card pending-entity"><b>${esc(p.entidad)}</b></article>`:`<article class="entity-card person-card pending-entity" data-entity="${esc(p.entidad)}"><div class="entity-title">${icon('people')}<h3>${esc(p.entidad)}</h3></div></article>`).join('');
 document.querySelector('#registration-notes').parentElement.insertAdjacentHTML('afterend',`<details class="method pending-disclosure"><summary>Entidades pendientes de confirmación</summary><div class="pending-entities">${pendingCards()}</div></details>`);
 const printBeforePending=buildPrint;
-buildPrint=function(){printBeforePending();document.querySelector('.informed-page .print-foot').insertAdjacentHTML('beforebegin',`<div class="pending-print"><h3>Entidades pendientes de confirmación</h3><div class="pending-entities">${pendingCards()}</div></div>`);};
+buildPrint=function(){printBeforePending();document.querySelector('.informed-page .print-foot').insertAdjacentHTML('beforebegin',`<div class="pending-print"><h3>Entidades pendientes de confirmación</h3><div class="pending-entities">${pendingCards(true)}</div></div>`);};
 buildPrint();window.SINTESIS.buildPrint=buildPrint;
 </script>
 </body></html>
