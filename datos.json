@@ -3981,6 +3981,27 @@
         "cuidados",
         "nucleo"
       ]
+    },
+    {
+      "entidad": "Colegio Diocesano de Albacete",
+      "cargo": "Directora",
+      "espacios": [
+        "convivencia"
+      ]
+    },
+    {
+      "entidad": "Colegio Diocesano de Albacete",
+      "cargo": "Mediadora",
+      "espacios": [
+        "convivencia"
+      ]
+    },
+    {
+      "entidad": "Colegio El Ave María",
+      "cargo": "Directora",
+      "espacios": [
+        "convivencia"
+      ]
     }
   ],
   "informadas": [
@@ -3988,11 +4009,16 @@
       "entidad": "ACCEM",
       "cargo": "Profesor de español",
       "espacios": []
+    },
+    {
+      "entidad": "Policía Nacional de Albacete",
+      "cargo": "Delegado Provincial de Participación Ciudadana",
+      "espacios": []
     }
   ],
   "counts": {
     "cuidados": 21,
-    "convivencia": 13,
+    "convivencia": 16,
     "nucleo": 9
   },
   "fuentes": {
@@ -4286,7 +4312,10 @@
     "GAI Albacete · SESCAM": "#a9d9c4",
     "Observatorio Local de Sostenibilidad (UCLM) y Consejo Social": "#b6cadd",
     "Centro de Salud Zona 6 · SESCAM": "#b8d3b0",
-    "ACCEM": "#edda8f"
+    "ACCEM": "#edda8f",
+    "Colegio Diocesano de Albacete": "#bce3ed",
+    "Colegio El Ave María": "#dcc9ef",
+    "Policía Nacional de Albacete": "#b5c3eb"
   },
   "cita_recomendada": "Asociación IntermediAcción. (2026). Las Seiscientas y El Cerrico: Hablemos de verdad. Proyecto de Intervención Comunitaria en los barrios La Milagrosa y La Estrella de Albacete. Ayuntamiento de Albacete. https://intermediaccion.es/wp-content/uploads/2026/05/Monografia_Comunitaria_Seiscientas_Cerrico.pdf",
   "acentos_entidades": {
@@ -4310,6 +4339,23 @@
     "GAI Albacete · SESCAM": "#367c61",
     "Observatorio Local de Sostenibilidad (UCLM) y Consejo Social": "#4a6d8b",
     "Centro de Salud Zona 6 · SESCAM": "#4a7e40",
-    "ACCEM": "#8c7520"
-  }
+    "ACCEM": "#8c7520",
+    "Colegio Diocesano de Albacete": "#347684",
+    "Colegio El Ave María": "#71518d",
+    "Policía Nacional de Albacete": "#4b5e9f"
+  },
+  "pendientes": [
+    {
+      "entidad": "URVIAL"
+    },
+    {
+      "entidad": "Hijas de la Caridad · Obra Social Margarita Naseau"
+    },
+    {
+      "entidad": "Fundación Atenea"
+    },
+    {
+      "entidad": "Escuela de Arte de Albacete"
+    }
+  ]
 }
